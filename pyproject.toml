@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rephrase"
+version = "0.1.0"
+description = "Rephrase your prompt: keep intent, prune noise"
+requires-python = ">=3.8"
+dependencies = ["requests"]
+
+[project.scripts]
+rephrase = "rephrase.rephrase:main"
+
+[tool.setuptools.packages.find]
+include = ["rephrase*"]
+
+[tool.setuptools.package-data]
+rephrase = ["settings.json", "PROMPT.md"]
